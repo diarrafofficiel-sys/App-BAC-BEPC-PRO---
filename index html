@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BAC & BEPC PRO</title>
+<style>body{font-family:Arial;background:#f0f2f5;margin:0}header{background:#0b5ed7;color:white;padding:20px;text-align:center}.box{background:white;margin:12px;padding:15px;border-radius:12px}.cours{background:#eef4ff;padding:10px;border-radius:8px;margin:6px 0}</style>
+</head><body>
+<header><h1>BAC & BEPC PRO</h1><p>Par Abdoulaye Diarrassouba - Cote d'Ivoire</p></header>
+<div class="box"><h2>BAC</h2>
+<div class="cours">Maths: Fonctions, Derivees, Suites</div>
+<div class="cours">Francais: Dissertation, Commentaire</div>
+<div class="cours">Philo: Conscience, Liberte, Etat</div>
+<div class="cours">Physique: Mecanique, Electricite</div></div>
+<div class="box"><h2>BEPC</h2>
+<div class="cours">Maths: Thales, Pythagore, Equations</div>
+<div class="cours">Francais: Texte argumentatif, Grammaire</div>
+<div class="cours">Anglais: Present, Past</div></div>
+<div class="box"><h2>Quiz</h2><p>Capitale de la Cote d'Ivoire ?</p><button onclick="alert('Bravo ! Yamoussoukro')">Yamoussoukro</button> <button onclick="alert('Non')">Abidjan</button></div>
+<p style="text-align:center">Bonne chance pour ton examen !</p>
+</body></html>
